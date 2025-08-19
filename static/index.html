@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:">
+  <title>perola</title>
+  <script src="https://esm.sh/@tailwindcss/browser" type="module"></script>
+  <script src="https://esm.sh/htmx.org" type="module"></script>
+  <meta name="htmx-config" content='{"selfRequestsOnly":false}'>
+</head>
+<body>
+  <div class="flex items-center justify-center h-screen">
+    <form class="flex flex-col">
+      <h2 class="font-bold text-center border-b-1 border-black m-2 p-2">Salão Salão</h2>
+      <label class="p-2">
+        E-mail
+        <input class="border border-black p-2">
+      </label>
+      <label class="p-2">
+        Senha
+        <input class="border border-black p-2">
+      </label>
+      <button
+        class="border border-black p-2 m-2"
+        hx-post="https://sxssdpyiuqbfmsrabxix.supabase.co/functions/v1/htmx"
+        hx-target="body"
+      >
+        Entrar
+      </button>
+    </form>
+  </div>
+  </div>
+</body>
+</html>
